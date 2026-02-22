@@ -1,0 +1,15 @@
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.exe
+C:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.deps.json
+C:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.runtimeconfig.json
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.dll
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.pdb
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.AssemblyInfoInputs.cache
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.AssemblyInfo.cs
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.csproj.CoreCompileInputs.cache
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.sourcelink.json
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.dll
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\refint\VacunacionCOVID.dll
+c:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.pdb
+C:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.genruntimeconfig.cache
+C:\Users\USUARIO\OneDrive\ProyectoPilas\VacunacionCOVID\obj\Debug\net10.0\ref\VacunacionCOVID.dll
